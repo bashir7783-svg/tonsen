@@ -1,0 +1,9 @@
+
+
+body {
+  background-image: url("./assets/tranquil-closeup-calm-sea-water-600nw-2548535485.webp");
+  background-size: cover;        /* ✅ makes it cover full screen */
+  background-position: center;   /* ✅ keeps it centered */
+  background-repeat: no-repeat;  /* ✅ no repeating */
+  height: 100vh;                 /* ✅ full viewport height */
+}
